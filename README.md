@@ -25,7 +25,7 @@ Ignore the two "Source code" files. GitHub adds them, and they aren't the game.
 
 ## Controls
 
-A joystick is best (tested with a Logitech Extreme 3D Pro), but the keyboard works too.
+A joystick is best (tested with a Logitech Extreme 3D Pro), but an Xbox controller or the keyboard work too.
 
 | | |
 |---|---|
@@ -40,8 +40,9 @@ A joystick is best (tested with a Logitech Extreme 3D Pro), but the keyboard wor
 | Pause | P |
 | Menu in flight | Esc |
 | Full screen | Alt-Enter |
+| Icons on / off | I |
 
-Start with **Fly Single Mission → Practice** for gunnery, a dogfight or free flight. Realism settings are under **Other Options → Preferences**.
+Start with **Fly Single Mission → Practice** for gunnery, a dogfight or free flight. Realism settings are under **Preferences → Realism Settings**, and you can change any key, joystick or controller button under **Preferences → Control Settings**.
 
 ## Feedback
 
